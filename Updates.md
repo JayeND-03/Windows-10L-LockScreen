@@ -7,6 +7,9 @@ Last updated: November-2026
 # Tested builds
 ✅[Experimental - 26H2] 26300.8289 up to 26340.9882
  - No problems so far.
+
+✅[Main - 23H2] 22631.6199
+ - Works as intended.
  
 ✅[Canary&Dev - 24H2] 26100.1
  - Somehow this was the build uupdump.net gave me instead of Beta 26120.5761, weird. But because of that, I tested it and updated the YAML codes.
