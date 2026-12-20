@@ -5,7 +5,7 @@ Last updated: November-2026
 ⚠️[Not tested] Windows 11 21H2 to 26120.5761 (Beta Channel)
 
 # Tested builds
-✅[Experimental - 26H2] 26300.8289 up to 26340.9882
+✅[Experimental - 26H2] 26300.8289 up to 26340.10280
  - No problems so far.
 
 ✅[Main - 23H2] 22631.6199
