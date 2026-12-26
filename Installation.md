@@ -1,7 +1,7 @@
 # Prerequisites
-  - The device you're testing this on is NOT your main. I won't be responsible for bricking your device or any related issues as you've been warned.
+ - The device you're testing this on is NOT your main. I won't be responsible for bricking your device or any related issues as you've been warned.
  - Your system is running Windows 11 21H2 (22000.194) or above. (Older builds including leaked ones already had the OG lock screen)
- - Windows Update is recommended to be paused/stopped completely to prevent tweaks from breaking.
+ - Even though Windhawk is generally safe. Windows Update is recommended to be paused/stopped completely to prevent tweaks from breaking.
  - Widgets should be turned off for original look and feel.
 # Installation
 Last updated: November-2026
@@ -34,4 +34,4 @@ On older build of Windows 11, lock screen didn't change much except the Date&Tim
 13. Back to Windhawk, go to "**Settings**" tab, click on the "**Textual mode**" button to switch to Textual mode
 14. Paste the code in the box and click "**Save settings**"
 ## Done!
-You can now behold the classic Lock Screen by pressing Windows+K, it's advisable to restart your computer for the tweaks to be fully applied.
+You can now behold the classic Lock Screen by pressing Windows+L, it's advisable to restart your computer for the tweaks to be fully applied.
