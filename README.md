@@ -3,7 +3,7 @@ Miss your Windows 10 Lock screen so bad? Don't worry, this will bring it back to
 
 Forked from https://github.com/Acercandr0/Solid-Mist Thank you.
 
-Last updated: November-2026
+Last updated: December-2026
 
 ## Table of contents
 ◇ [README (You are currently here)](https://github.com/JayeND-03/Windows-10L-LockScreen/blob/main/README.md)
@@ -12,9 +12,9 @@ Last updated: November-2026
 
 ◇ [Updates](https://github.com/JayeND-03/Windows-10L-LockScreen/blob/main/Updates.md)
 
-◇ Limitations
+◇ [Limitations](https://github.com/JayeND-03/Windows-10L-LockScreen#limitations)
 
-◇ Previews
+◇ [Previews](https://github.com/JayeND-03/Windows-10L-LockScreen#previews)
 
 # Limitations
 ## First logon
